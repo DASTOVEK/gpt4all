@@ -1,0 +1,13 @@
+name: gpt4all
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/99b03ae6-ff80-4cff-9710-a71d718fab74
+description: 'GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.'
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
